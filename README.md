@@ -1,5 +1,7 @@
 HoopScout - NBA Stats Browser
 
+![HoopScout Screenshot](screenshot.png)
+
 Features:
 - Search any NBA player by name
 - Click through to a full player profile
